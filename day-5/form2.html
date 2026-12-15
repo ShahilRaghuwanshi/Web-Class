@@ -1,27 +1,67 @@
 <!DOCTYPE html>
-<hmtl>
+<html>
     <head>
         <title>User Form</title>
     </head>
     <body>
+        <form action="https://www.google.com">
         <fieldset>
             <legend>Personal Details</legend>
             <label>First Name</label>
-            <input type="text" required id="fname" name="fname" palceholder="Ex: Sachin" ><br><br>
+            <input type="text" required id="fname" name="fname" placeholder="Ex: Sachin" ><br><br>
             <label>Middle Name</label>
-            <input type="text" required id="mname" name="mname" palceholder="Ex: Ramesh" ><br><br>
+            <input type="text" id="mname" name="mname" placeholder="Ex: Ramesh" ><br><br>
             <label>Last Name</label>
-            <input type="text" required id="lname" name="lname" palceholder="Ex: Tendulakr" ><br><br>
+            <input type="text" required id="lname" name="lname" placeholder="Ex: Tendulkar"><br><br>
             <label>Age</label>
-            <input type="number" required id="age" name="age" palceholder="Ex: 23" ><br><br>
+            <input type="number" required id="age" name="age" placeholder="Ex: 23"><br><br>
             <label>DOB</label>
-            <input type="date" required id="dob" name="dob" palceholder="" ><br><br>
+            <input type="date" required id="dob" name="dob" placeholder=""><br><br>
             <label>Email</label>
-            <input type="email" required id="email" name="email" palceholder="Ex: Sachin@gmail.com" ><br><br>
+            <input type="email" required id="email" name="email" placeholder="Ex: Sachin@gmail.com"><br><br>
         </fieldset>
 
         <fieldset>
-            
-        </fieldset>
+            <legend>Education Details</legend>
+            <label>Department</label>
+            <input type="radio" id="cs" name="dept" required>
+            <label>CS</label>
+            <input type="radio" id="ece" name="dept" required>
+            <label>ece</label>
+            <input type="radio" id="civil" name="dept" required>
+            <label>Civil</label>
+            <input type="radio" id="mech" name="dept" required>
+            <label>Mechanical</label><br><br>
+
+            <label>YOP</label>
+            <input list="YOP" id="year" name="year">
+            <datalist id="YOP">
+                <option>2020</option>
+                <option>2021</option>
+                <option>2022</option>
+                <option>2023</option>
+                <option>2024</option>
+                <option>2025</option>
+                <option>2026</option>
+                <option>2027</option>
+            </datalist><br><br>
+
+            <label>Course</label>
+            <input list="course" id="sub" name="sub">
+            <datalist id="course">
+                <option>MPC1</option>
+                <option>MPC2</option>
+            </datalist><br><br>
+
+            <label>Skills</label>
+            <input type="checkbox" id="html" name="html">
+            <label>HTML</label>
+            <input type="checkbox" id="css" name="css">
+            <label>CSS</label>
+            <input type="checkbox" id="js" name="js">
+            <label>JavaScript</label>
+        </fieldset><br>
+        <input type="submit">
+        </form>
     </body>
-</hmtl>
+</html>
